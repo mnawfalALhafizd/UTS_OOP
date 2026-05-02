@@ -8,7 +8,7 @@ package uts;
  *
  * @author ASUS
  */
-public class User { //membuat class user
+public class User {
     int id;      // Variabel untuk menyimpan ID user
     String email; // Variabel untuk email user
     String password; // Variabel untuk password user
